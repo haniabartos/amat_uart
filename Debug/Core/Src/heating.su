@@ -1,0 +1,5 @@
+../Core/Src/heating.c:33:6:modules_init	24	static
+../Core/Src/heating.c:53:6:module_active	16	static
+../Core/Src/heating.c:62:6:is_module_heated	24	static
+../Core/Src/heating.c:102:6:all_heated	24	static
+../Core/Src/heating.c:122:6:modules_heating	32	static

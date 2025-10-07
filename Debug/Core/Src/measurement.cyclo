@@ -1,0 +1,4 @@
+../Core/Src/measurement.c:20:6:callibration	1
+../Core/Src/measurement.c:25:6:mux_select	3
+../Core/Src/measurement.c:36:6:measurement	7
+../Core/Src/measurement.c:88:6:values_eval	2
